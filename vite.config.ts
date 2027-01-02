@@ -49,7 +49,7 @@ export default defineConfig({
     tailwindcss(),
     yaml(),
   ],
-  base: process.env.PATH_PREFIX ? `${process.env.PATH_PREFIX}/` : '/',
+  base: '/',
   define: {
     'import.meta.env.VERCEL': JSON.stringify(process.env.VERCEL),
   },
